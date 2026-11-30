@@ -43,7 +43,7 @@ Read it as the reader, cold.
   reader needs, not the order you thought of things.
 - Check every fact, name, number and quotation against its source.
 
-For the patterns that mark text as machine-written, use the `stop-slop`
+For the patterns that mark text as machine-written, use the `humanizer`
 skill on the draft.
 
 ## Academic writing

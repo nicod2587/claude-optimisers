@@ -6,6 +6,7 @@ keeps the original LICENSE file.
 | Skill | Author | Source | Changes |
 | --- | --- | --- | --- |
 | `stop-slop` | Hardik Pandya | https://github.com/hardikpandya/stop-slop | none |
+| `humanizer` | Siqi Chen (blader) | https://github.com/blader/humanizer (v4.0.0, commit a32f244) | none |
 
 `setup-claude` and `cheat-sheet` are original to this repo.
 

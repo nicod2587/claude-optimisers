@@ -11,7 +11,9 @@ const CORE = `# Working method
 - Keep a second explanation alive until evidence removes it.
 - Before answering, run the check that would fail if you were wrong, and reread the request against what you produced. Say what you did not do or could not verify.
 
-Load the \`toolkit:cheat-sheet\` skill and read the matching page before you: debug something that is not obvious, change code across several files, review code or a plan, cite literature, derive or model something, report a statistic, write prose that will be submitted or published, give advice on a decision, or say "done" after many steps. Load it too when the same fix has failed twice.`
+Load the \`toolkit:cheat-sheet\` skill and read the matching page before you: debug something that is not obvious, change code across several files, review code or a plan, cite literature, derive or model something, report a statistic, write prose that will be submitted or published, give advice on a decision, or say "done" after many steps. Load it too when the same fix has failed twice.
+
+Write every reply in plain, direct prose: state each point once, connect clauses with commas, colons and full stops, and end on the last fact. Before you hand over prose someone will read, send or submit (an email, a statement, a report, a doc, a commit message or PR body), load the \`toolkit:humanizer\` skill and apply it in embedded mode.`
 
 export const register: Register = on => {
   on('prompt.compose', async ($, e, next) => {

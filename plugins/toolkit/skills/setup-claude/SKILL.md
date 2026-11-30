@@ -51,7 +51,7 @@ first.
 
 4. **Duplicate skills.** List `~/.claude/skills/`. If a folder there has the
    same name as a skill this plugin or the obsidian plugin provides
-   (cheat-sheet, stop-slop, obsidian-markdown, obsidian-cli, obsidian-bases, json-canvas,
+   (cheat-sheet, humanizer, stop-slop, obsidian-markdown, obsidian-cli, obsidian-bases, json-canvas,
    defuddle) or as one of Matt Pocock's skills (grill-me, grilling, handoff,
    tdd, diagnosing-bugs, code-review, and the rest of mattpocock-skills), it
    loads twice. Offer to move those

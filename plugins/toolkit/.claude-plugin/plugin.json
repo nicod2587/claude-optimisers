@@ -1,7 +1,7 @@
 {
   "name": "toolkit",
-  "version": "0.3.2",
-  "description": "Everyday skills (cheat-sheet, stop-slop) plus /setup-claude, which rebuilds this Claude Code setup on a new computer (including Matt Pocock's skills plugin and the global CLAUDE.md)",
+  "version": "0.4.0",
+  "description": "Everyday skills (cheat-sheet, humanizer, stop-slop) plus /setup-claude, which rebuilds this Claude Code setup on a new computer (including Matt Pocock's skills plugin and the global CLAUDE.md)",
   "license": "MIT",
   "author": {
     "name": "nicod2587"
